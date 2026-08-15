@@ -4,5 +4,6 @@ int main()
 {
 	cout<<"ssb lab"<<endl;
 	cout<<"learn";
+	cout<<"wow!!"<<endl
 	return 0;
 }
